@@ -6,96 +6,91 @@ export default function LandingPage() {
     <main style={{ backgroundColor: "#0D0D0D", minHeight: "100vh" }}>
       <Navbar />
 
-      {/* Hero Section */}
+          {/* Hero Section — minimal first fold, two clear paths in */}
       <section style={{
-        padding: "80px 24px 60px",
-        background: "radial-gradient(ellipse at top right, rgba(245,166,35,0.1), transparent 60%)",
+        minHeight: "calc(100vh - 65px)",
+        display: "flex",
+        flexDirection: "column",
+        alignItems: "center",
+        justifyContent: "center",
+        padding: "40px 24px",
+        background: "radial-gradient(ellipse at bottom, rgba(245,166,35,0.14), transparent 65%)",
         borderBottom: "1px solid #2A2A2A",
+        textAlign: "center",
       }}>
-        <div style={{ maxWidth: "900px", margin: "0 auto", textAlign: "center" }}>
-          <div style={{
-            display: "inline-flex",
-            alignItems: "center",
-            gap: "8px",
-            backgroundColor: "#1A1A1A",
-            border: "1px solid #F5A623",
-            borderRadius: "999px",
-            padding: "6px 16px",
-            marginBottom: "32px",
-          }}>
-            <span style={{ fontSize: "14px" }}>🌍</span>
-            <span style={{ color: "#F5A623", fontSize: "12px", fontWeight: 600 }}>
-              Africa&apos;s Discovery Platform
-            </span>
-          </div>
-
+        <div style={{ maxWidth: "700px" }}>
           <h1 style={{
             fontFamily: "Georgia, serif",
-            fontSize: "clamp(36px, 6vw, 72px)",
+            fontSize: "clamp(36px, 7vw, 64px)",
             fontWeight: 900,
             color: "#E8E8E8",
             lineHeight: 1.1,
-            marginBottom: "24px",
+            marginBottom: "20px",
           }}>
-            Discover What Can
+            Discover what&apos;s
             <br />
-            <span style={{ color: "#F5A623" }}>Move You Forward</span>
+            <span style={{ color: "#F5A623" }}>next.</span>
           </h1>
 
           <p style={{
             color: "#6B6B6B",
-            fontSize: "18px",
-            lineHeight: 1.8,
-            maxWidth: "640px",
+            fontSize: "16px",
+            lineHeight: 1.7,
+            maxWidth: "460px",
             margin: "0 auto 40px",
           }}>
-            Discover opportunities, scholarships, grants, fellowships, internships,
-            jobs, events, competitions, communities, and learning resources —
-            all in one trusted place.
+            Africa&apos;s Discovery Platform for opportunities, events, and communities.
           </p>
 
-          <div style={{ display: "flex", gap: "16px", justifyContent: "center", flexWrap: "wrap" }}>
+          <div style={{ display: "flex", gap: "14px", justifyContent: "center", flexWrap: "wrap", marginBottom: "28px" }}>
             <Link href="/events" style={{
               backgroundColor: "#F5A623",
               color: "#0D0D0D",
               fontWeight: 700,
               fontSize: "16px",
-              padding: "16px 32px",
+              padding: "16px 36px",
               borderRadius: "12px",
               textDecoration: "none",
-              display: "inline-flex",
-              alignItems: "center",
-              gap: "8px",
+              display: "inline-block",
+              minWidth: "160px",
             }}>
-              🔍 Explore Discoveries
+              🔍 Explore
             </Link>
-            <Link href="/submit" style={{
+            <Link href="/discover" style={{
               backgroundColor: "transparent",
-              color: "#E8E8E8",
-              fontWeight: 600,
+              color: "#F5A623",
+              fontWeight: 700,
               fontSize: "16px",
-              padding: "16px 32px",
+              padding: "16px 36px",
               borderRadius: "12px",
               textDecoration: "none",
-              border: "1px solid #2A2A2A",
-              display: "inline-flex",
-              alignItems: "center",
-              gap: "8px",
+              border: "1.5px solid #F5A623",
+              display: "inline-block",
+              minWidth: "160px",
             }}>
-              Submit a Discovery →
+              ✨ Discover
             </Link>
           </div>
 
-          <p style={{ color: "#6B6B6B", fontSize: "13px", marginTop: "20px" }}>
-            Built for dreamers, builders, and opportunity seekers across Africa.
-          </p>
+          <Link href="#categories" style={{
+            color: "#6B6B6B",
+            fontSize: "13px",
+            textDecoration: "none",
+            display: "inline-flex",
+            flexDirection: "column",
+            alignItems: "center",
+            gap: "4px",
+          }}>
+            Learn more
+            <span style={{ fontSize: "16px" }}>↓</span>
+          </Link>
         </div>
       </section>
-
-      {/* Discovery Categories */}
-      <section style={{
+            {/* Discovery Categories */}
+      <section id="categories" style={{
         padding: "80px 24px",
         borderBottom: "1px solid #2A2A2A",
+        scrollMarginTop: "80px",
       }}>
         <div style={{ maxWidth: "900px", margin: "0 auto", textAlign: "center" }}>
           <h2 style={{
