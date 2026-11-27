@@ -50,8 +50,7 @@ export default function AdminPage() {
     }
     if (hasPermission(userRole, "manage_discoveries")) setActiveTab("events");
     else if (hasPermission(userRole, "manage_blog")) setActiveTab("blog");
-    else if (hasPermission(userRole, "manage_spotlight")) setActiveTab("spotlight");
-    else if (hasPermission(userRole, "manage_finance")) setActiveTab("editors");
+        else if (hasPermission(userRole, "manage_spotlight")) setActiveTab("spotlight");
   }
 
   async function handleLogin() {
@@ -339,7 +338,14 @@ export default function AdminPage() {
           </div>
         )}
 
-               {/* Blog tab */}
+                       {activeTab === null && (
+          <div style={{ textAlign: "center", padding: "48px", backgroundColor: "#1A1A1A", border: "1px solid #2A2A2A", borderRadius: "16px" }}>
+            <p style={{ color: "#E8E8E8", fontSize: "16px", fontWeight: 700, marginBottom: "8px" }}>No admin tools for your role yet</p>
+            <p style={{ color: "#6B6B6B", fontSize: "14px" }}>Moderators find and submit discoveries from the Discover page.</p>
+          </div>
+        )}
+
+        {/* Blog tab */}
         {activeTab === "blog" && <BlogAdmin />}
         {activeTab === "spotlight" && <SpotlightAdmin />}
         {activeTab === "editors" && <EditorsAdmin />}

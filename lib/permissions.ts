@@ -1,7 +1,8 @@
 export type Role = "admin" | "editor" | "moderator" | "finance" | "user";
 
 export type Permission =
-  | "manage_discoveries"
+    | "manage_discoveries"
+  | "submit_discoveries"
   | "manage_blog"
   | "manage_spotlight"
   | "manage_users"
@@ -10,8 +11,9 @@ export type Permission =
   | "view_analytics";
 
 const ROLE_PERMISSIONS: Record<Role, Permission[]> = {
-  admin: [
+    admin: [
     "manage_discoveries",
+    "submit_discoveries",
     "manage_blog",
     "manage_spotlight",
     "manage_users",
@@ -20,7 +22,7 @@ const ROLE_PERMISSIONS: Record<Role, Permission[]> = {
     "view_analytics",
   ],
   editor: ["manage_blog", "manage_spotlight"],
-  moderator: ["manage_discoveries"],
+  moderator: ["submit_discoveries"],
   finance: ["manage_finance", "view_analytics"],
   user: [],
 };

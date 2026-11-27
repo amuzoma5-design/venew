@@ -203,7 +203,7 @@ export default function DiscoveryAgentSearch() {
                   </p>
                 )}
 
-                {hasPermission(role, "manage_discoveries") && (
+                                {hasPermission(role, "submit_discoveries") && (
                   <div style={{ marginBottom: "12px" }}>
                     {savedIndices.has(i) ? (
                       <span style={{ display: "inline-block", backgroundColor: "#10B98120", color: "#10B981", fontWeight: 700, fontSize: "12px", padding: "8px 16px", borderRadius: "999px" }}>

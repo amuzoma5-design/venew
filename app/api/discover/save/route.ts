@@ -2,7 +2,7 @@ import { NextResponse } from "next/server";
 import { supabaseAdmin, verifyPermission } from "@/lib/verifyAdmin";
 
 export async function POST(req: Request) {
-  const check = await verifyPermission(req, "manage_discoveries");
+    const check = await verifyPermission(req, "submit_discoveries");
   if (!check.ok) return NextResponse.json({ error: check.error }, { status: check.status });
 
   const discovery = await req.json();
